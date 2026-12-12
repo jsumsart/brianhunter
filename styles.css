@@ -89,7 +89,7 @@ h1 .script-line { margin: .16em 0 0 .2em; font-family: var(--font-script); font-
 .ornament { color: var(--gold); }
 
 .statement { padding: clamp(6rem, 13vw, 11rem) 8vw; text-align: center; background: var(--cream); color: var(--ink); position: relative; }
-.statement .kicker, .work-section .kicker, .about .kicker { color: #76598a; }
+.statement .kicker, .work-section .kicker { color: #76598a; }
 blockquote { max-width: 1000px; margin: 0 auto; font: clamp(2.5rem, 6.4vw, 5.7rem)/1.1 var(--font-display); letter-spacing: -.025em; }
 .flourish { margin-top: 2.5rem; font-size: 2.4rem; color: var(--gold); }
 
@@ -133,6 +133,7 @@ h2 em { font-family: var(--font-script); font-size: 1.08em; font-weight: 400; fo
 .curatorial-intro { position: relative; max-width: 1120px; margin: 0 auto; display: grid; grid-template-columns: 1.25fr .75fr; gap: 2rem 7vw; align-items: end; }
 .curatorial-intro .kicker, .textile-note .kicker { grid-column: 1 / -1; color: var(--lavender); }
 .curatorial-intro h2 { font-size: clamp(4rem, 8vw, 8rem); }
+.curatorial h2 em { color: var(--lilac); }
 .curatorial-lede { margin: 0 0 .7rem; color: #e7ddea; font: 1.05rem/1.8 var(--font-body); }
 .curatorial-practice { position: relative; max-width: 1120px; margin: clamp(5rem, 9vw, 9rem) auto 0; border-top: 1px solid rgba(226,210,237,.28); }
 .practice-row { display: grid; grid-template-columns: 4rem minmax(0, .85fr) minmax(260px, 1.15fr); gap: 2rem 3.5rem; padding: 3rem 0; border-bottom: 1px solid rgba(226,210,237,.28); align-items: center; }
@@ -156,6 +157,7 @@ h2 em { font-family: var(--font-script); font-size: 1.08em; font-weight: 400; fo
 .portrait-frame::after { bottom: -1.4rem; left: 50%; transform: translateX(-50%); }
 .artist-portrait { width: 100%; min-height: 570px; aspect-ratio: 4 / 5; border-radius: 48% 48% 5px 5px; object-fit: cover; object-position: 50% 35%; background: #064c3f; }
 .about-copy { max-width: 600px; position: relative; z-index: 1; }
+.about .kicker, .about h2 em { color: var(--lilac); }
 .about-copy p:not(.kicker) { color: #eee5f0; line-height: 1.8; font-size: 1.05rem; max-width: 38rem; }
 .drop-cap::first-letter { float: left; margin: .05em .12em 0 0; font: 4.3rem/.75 var(--font-display); color: var(--lavender); }
 .signature { display: block; margin-top: 2rem; font: 3.8rem var(--font-script); color: var(--lavender); transform: rotate(-2deg); }
@@ -165,7 +167,7 @@ h2 em { font-family: var(--font-script); font-size: 1.08em; font-weight: 400; fo
 .contact::before { left: -16vw; top: -14vw; transform: rotate(35deg); }
 .contact::after { right: -17vw; bottom: -16vw; transform: rotate(-24deg); }
 .contact-ornament { font-size: 3rem; color: #715080; margin-bottom: 1rem; }
-.contact .kicker { color: #62426f; }
+.contact .kicker { color: #55345f; }
 .contact > p:not(.kicker,.contact-note) { font: 1.1rem/1.7 var(--font-body); }
 .button { display: inline-flex; align-items: center; gap: 2rem; margin-top: 2rem; padding: .75rem .8rem .75rem 1.5rem; min-height: 3.5rem; border: 2px solid var(--ink); border-radius: 999px; text-decoration: none; text-transform: uppercase; letter-spacing: .1em; font-size: .85rem; font-weight: 700; transition: .2s; }
 .button span { width: 2.5rem; height: 2.5rem; display: grid; place-items: center; border-radius: 50%; background: var(--ink); color: var(--cream); }
