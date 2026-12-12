@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Italianno&display=swap');
+
 :root {
   --ink: #1e1625;
   --plum: #34203e;
@@ -9,6 +11,7 @@
   --hairline: rgba(245, 237, 223, 0.4);
   --font-body: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --font-display: Georgia, "Times New Roman", serif;
+  --font-script: "Italianno", "Brush Script MT", cursive;
 }
 
 * { box-sizing: border-box; }
@@ -71,7 +74,7 @@ nav a:hover::after, nav a:focus-visible::after { right: 0; }
 .eyebrow, .kicker { margin: 0 0 1.25rem; color: var(--cream); text-transform: uppercase; letter-spacing: .16em; font-size: .82rem; font-weight: 700; }
 h1 { margin: 0; font: 700 clamp(4.5rem, 14vw, 11rem)/.78 var(--font-display); letter-spacing: -.035em; text-shadow: 0 3px 35px rgba(26, 12, 30, .25); }
 h1 span { display: block; }
-h1 .script-line { margin: .12em 0 0 .18em; font-family: var(--font-display); font-size: .82em; font-style: italic; font-weight: 400; color: var(--cream); }
+h1 .script-line { margin: .16em 0 0 .2em; font-family: var(--font-script); font-size: 1.05em; font-weight: 400; color: var(--cream); }
 .hero-intro { max-width: 40rem; margin: clamp(3rem, 7vh, 5rem) 0 0; font: clamp(1.05rem, 1.5vw, 1.25rem)/1.7 var(--font-body); }
 .seal {
   position: absolute; right: 6vw; bottom: 11vh; width: 92px; height: 92px;
@@ -93,13 +96,13 @@ blockquote { max-width: 1000px; margin: 0 auto; font: clamp(2.5rem, 6.4vw, 5.7re
 .work-section { padding: clamp(6rem, 10vw, 10rem) 5vw; background: var(--paper); color: var(--ink); }
 .section-heading { display: flex; justify-content: space-between; align-items: end; padding-bottom: 3rem; border-bottom: 1px solid rgba(30,22,37,.25); }
 h2 { margin: 0; font: 700 clamp(3.3rem, 9vw, 8rem)/.95 var(--font-display); letter-spacing: -.035em; }
-h2 em { font-family: var(--font-display); font-weight: 400; font-style: italic; color: #68457e; }
+h2 em { font-family: var(--font-script); font-size: 1.08em; font-weight: 400; font-style: normal; color: #68457e; }
 .section-note { max-width: 24rem; color: #493b4e; line-height: 1.7; font-size: 1rem; }
 .series-heading { max-width: 1200px; margin: 7rem auto 3.5rem; padding: 1.5rem 0; display: grid; grid-template-columns: auto 1fr auto; align-items: end; gap: 1.5rem; border-top: 1px solid rgba(30,22,37,.25); border-bottom: 1px solid rgba(30,22,37,.25); }
 .series-heading--paintings { margin-top: 10rem; }
 .series-heading h3 { margin: 0; font: clamp(2rem, 4vw, 4rem)/1 var(--font-display); }
 .series-heading p { margin: .4rem 0 0; color: #513f56; font-size: .85rem; text-transform: uppercase; letter-spacing: .1em; }
-.series-heading .series-number { align-self: center; margin: 0; font: 2.5rem var(--font-display); color: #76521f; }
+.series-heading .series-number { align-self: center; margin: 0; font: 2.8rem var(--font-script); color: #76521f; }
 .series-heading > span { color: #513f56; font-size: .78rem; text-transform: uppercase; letter-spacing: .1em; text-align: right; }
 .performance-gallery { max-width: 1120px; margin: 0 auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(2rem, 4vw, 4rem); align-items: start; }
 .performance-gallery .art-card:nth-child(2) { margin-top: 4rem; }
@@ -155,7 +158,7 @@ h2 em { font-family: var(--font-display); font-weight: 400; font-style: italic; 
 .about-copy { max-width: 600px; position: relative; z-index: 1; }
 .about-copy p:not(.kicker) { color: #eee5f0; line-height: 1.8; font-size: 1.05rem; max-width: 38rem; }
 .drop-cap::first-letter { float: left; margin: .05em .12em 0 0; font: 4.3rem/.75 var(--font-display); color: var(--lavender); }
-.signature { display: block; margin-top: 2rem; font: italic 2.4rem var(--font-display); color: var(--lavender); }
+.signature { display: block; margin-top: 2rem; font: 3.8rem var(--font-script); color: var(--lavender); transform: rotate(-2deg); }
 
 .contact { padding: clamp(7rem, 14vw, 13rem) 5vw; text-align: center; background: var(--lavender); color: var(--ink); position: relative; overflow: hidden; }
 .contact::before, .contact::after { content: ""; position: absolute; width: 33vw; height: 33vw; border: 2px solid rgba(86,54,99,.16); border-radius: 41% 59% 70% 30%; }
